@@ -25,7 +25,7 @@ Me enfoco en la intersección entre la ingeniería rigurosa y el desarrollo de s
 Fundé **NMS Engineering & Consulting (NMS Tech Group)** en 2025: una empresa de software y consultoría en Santiago donde construimos productos propios y soluciones corporativas operando bajo un servidor físico y arquitecturas a medida.
 
 - 🏢 Founder @ [NMS Tech Group](https://nmsdev.tech) · Santiago, Chile
-- 👥 Liderando un equipo multidisciplinario de ingenieros informáticos, comerciales, de redes, diseñadores, expertos en MKT, audiovisuales y consultores SAP.
+- 👥 Liderando un equipo multidisciplinario de ingenieros informáticos, comerciales, de redes, diseñadores, expertos en marketing, audiovisuales y consultores SAP.
 - 🔭 Trabajando en sistemas fullstack con **Next.js 15**, **NestJS** y **SQL Server**
 - 🌱 Profundizando en infraestructura on-premise, Docker y Cloudflare Zero Trust
 - 💬 Pregúntame sobre diseño relacional de bases de datos y despliegues en producción
