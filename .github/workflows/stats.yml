@@ -17,9 +17,9 @@ jobs:
         uses: stats-organization/github-readme-stats-action@v2
         with:
           card: stats
-          options: username=elnames&show_icons=true&theme=radical&hide_border=true&bg_color=0D1117&text_color=C9D1D9&title_color=58A6FF
+          options: username=elnames&show_icons=true&count_private=true&theme=radical&hide_border=true&bg_color=0D1117&text_color=C9D1D9&title_color=58A6FF
           path: profile/stats.svg
-          token: ${{ secrets.GITHUB_TOKEN }}
+          token: ${{ secrets.STATS_TOKEN || secrets.GITHUB_TOKEN }}
 
       - name: Tarjeta de lenguajes
         uses: stats-organization/github-readme-stats-action@v2
@@ -27,7 +27,7 @@ jobs:
           card: top-langs
           options: username=elnames&layout=compact&langs_count=8&theme=radical&hide_border=true&bg_color=0D1117&text_color=C9D1D9&title_color=58A6FF
           path: profile/top-langs.svg
-          token: ${{ secrets.GITHUB_TOKEN }}
+          token: ${{ secrets.STATS_TOKEN || secrets.GITHUB_TOKEN }}
 
       - name: Guardar tarjetas
         run: |
