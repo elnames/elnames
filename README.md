@@ -74,5 +74,5 @@ Partimos en agosto de 2025 con una idea simple: que una empresa pueda tener un s
   <img src="./profile/stats.svg" alt="Estadísticas de GitHub" />
   <img src="./profile/top-langs.svg" alt="Lenguajes más usados" />
   <br />
-  <img src="https://streak-stats.demolab.com/?user=elnames&exclude_days=Sat,Sun&v=20261201b&theme=radical&hide_border=true&background=0D1117&ring=58A6FF&fire=58A6FF&currStreakNum=C9D1D9&sideNums=C9D1D9&currStreakLabel=58A6FF&sideLabels=58A6FF&dates=C9D1D9" alt="Racha de contribuciones" />
+  <img src="https://streak-stats.demolab.com/?user=elnames&v=20261210&theme=radical&hide_border=true&background=0D1117&ring=58A6FF&fire=58A6FF&currStreakNum=C9D1D9&sideNums=C9D1D9&currStreakLabel=58A6FF&sideLabels=58A6FF&dates=C9D1D9" alt="Racha de contribuciones" />
 </div>
